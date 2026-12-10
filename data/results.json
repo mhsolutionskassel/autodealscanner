@@ -1,19 +1,36 @@
 {
-  "updated_at": "2026-12-09T20:58:22.333804+00:00",
+  "updated_at": "2026-12-10T22:43:20.222243+00:00",
   "location": "Kassel",
   "radius_km": 100,
   "min_price": 100,
   "max_price": 7000,
   "seller_filter": "PRIVATE",
   "searches_run": 3,
-  "ads_found": 131,
+  "ads_found": 130,
   "cars_evaluated": 96,
   "similar_checks_run": 0,
   "similar_checks_limit": 0,
   "min_target_profit": 800,
   "profitable_offers": 0,
-  "market_values_estimated": 2,
+  "market_values_estimated": 4,
   "ads": [
+    {
+      "id": "3594996539",
+      "title": "Auto Ford Fiesta",
+      "price": 900,
+      "estimated_market_value": 1849,
+      "cost_reserve": 1150,
+      "estimated_profit": -201,
+      "profit_target": 800,
+      "status": "Kein rechnerischer Gewinn",
+      "seller_type": "PRIVATE",
+      "comparable_ads": 3,
+      "model_key": "ford fiesta",
+      "estimation_note": "Median aus 3 anderen privaten Suchtreffern mit Modell-Schlüssel „ford fiesta“. Baujahr, Laufleistung, Motor und Zustand werden nicht exakt abgeglichen.",
+      "location": "Laubach",
+      "created_at": "2026-12-09T19:17:08.000Z",
+      "url": "https://www.kleinanzeigen.de/s-anzeige/auto-ford-fiesta/3594996539-216-4680"
+    },
     {
       "id": "3591501850",
       "title": "VW Golf Gebrauchtwagen",
@@ -30,6 +47,23 @@
       "location": "Wölfersheim",
       "created_at": "2026-12-05T23:11:48.000Z",
       "url": "https://www.kleinanzeigen.de/s-anzeige/vw-golf-gebrauchtwagen/3591501850-216-4347"
+    },
+    {
+      "id": "3590554829",
+      "title": "Ford Fiesta 1.6 TDCI    TÜV  07/2027",
+      "price": 1500,
+      "estimated_market_value": 1849,
+      "cost_reserve": 850,
+      "estimated_profit": -501,
+      "profit_target": 800,
+      "status": "Kein rechnerischer Gewinn",
+      "seller_type": "PRIVATE",
+      "comparable_ads": 3,
+      "model_key": "ford fiesta",
+      "estimation_note": "Median aus 3 anderen privaten Suchtreffern mit Modell-Schlüssel „ford fiesta“. Baujahr, Laufleistung, Motor und Zustand werden nicht exakt abgeglichen.",
+      "location": "Hilchenbach",
+      "created_at": "2026-12-10T22:30:30.000Z",
+      "url": "https://www.kleinanzeigen.de/s-anzeige/ford-fiesta-1-6-tdci-tuev-07-2027/3590554829-216-1468"
     },
     {
       "id": "3593534077",
@@ -66,8 +100,8 @@
       "url": "https://www.kleinanzeigen.de/s-anzeige/golf-4-1-4-16v-auto-fuer-bastler/3594789088-216-24683"
     },
     {
-      "id": "3594228489",
-      "title": "Auto verkaufen",
+      "id": "3595430663",
+      "title": "SUCHEN Auto in Raten",
       "price": 250,
       "estimated_market_value": null,
       "cost_reserve": 850,
@@ -78,9 +112,9 @@
       "comparable_ads": 0,
       "model_key": null,
       "estimation_note": "Nicht ausreichend viele vergleichbare private Suchtreffer für eine Marktwertschätzung.",
-      "location": "Aßlar",
-      "created_at": "2026-12-08T20:30:59.000Z",
-      "url": "https://www.kleinanzeigen.de/s-anzeige/auto-verkaufen/3594228489-216-4841"
+      "location": "Heepen",
+      "created_at": "2026-12-10T12:37:29.000Z",
+      "url": "https://www.kleinanzeigen.de/s-anzeige/suchen-auto-in-raten/3595430663-216-1084"
     },
     {
       "id": "3564888758",
@@ -100,26 +134,9 @@
       "url": "https://www.kleinanzeigen.de/s-anzeige/peugeot-306-gebrauchtwagen-bastlerfahrzeug/3564888758-216-29218"
     },
     {
-      "id": "3593218286",
-      "title": "Auto ohne TÜV und Preis ist fest",
-      "price": 300,
-      "estimated_market_value": null,
-      "cost_reserve": 1150,
-      "estimated_profit": null,
-      "profit_target": 800,
-      "status": "NICHT AUSREICHEND BEWERTBAR",
-      "seller_type": "PRIVATE",
-      "comparable_ads": 0,
-      "model_key": null,
-      "estimation_note": "Nicht ausreichend viele vergleichbare private Suchtreffer für eine Marktwertschätzung.",
-      "location": "Paderborn",
-      "created_at": "2026-12-07T17:03:35.000Z",
-      "url": "https://www.kleinanzeigen.de/s-anzeige/auto-ohne-tuev-und-preis-ist-fest/3593218286-216-2164"
-    },
-    {
-      "id": "3593753622",
-      "title": "Auto VW Passat 1.6 aus 12.2003",
-      "price": 500,
+      "id": "3594103026",
+      "title": "Auto Smart Forfour 2005, halbautomatik, tüv bis Juli 27.",
+      "price": 400,
       "estimated_market_value": null,
       "cost_reserve": 850,
       "estimated_profit": null,
@@ -127,11 +144,45 @@
       "status": "NICHT AUSREICHEND BEWERTBAR",
       "seller_type": "PRIVATE",
       "comparable_ads": 0,
-      "model_key": "vw passat",
+      "model_key": "smart forfour",
       "estimation_note": "Nicht ausreichend viele vergleichbare private Suchtreffer für eine Marktwertschätzung.",
-      "location": "Stieghorst",
-      "created_at": "2026-12-08T11:49:56.000Z",
-      "url": "https://www.kleinanzeigen.de/s-anzeige/auto-vw-passat-1-6-aus-12-2003/3593753622-216-1065"
+      "location": "Bad Oeynhausen",
+      "created_at": "2026-12-08T18:01:07.000Z",
+      "url": "https://www.kleinanzeigen.de/s-anzeige/auto-smart-forfour-2005-halbautomatik-tuev-bis-juli-27-/3594103026-216-1240"
+    },
+    {
+      "id": "3595398270",
+      "title": "Auto VW fox",
+      "price": 500,
+      "estimated_market_value": null,
+      "cost_reserve": 1150,
+      "estimated_profit": null,
+      "profit_target": 800,
+      "status": "NICHT AUSREICHEND BEWERTBAR",
+      "seller_type": "PRIVATE",
+      "comparable_ads": 0,
+      "model_key": "vw fox",
+      "estimation_note": "Nicht ausreichend viele vergleichbare private Suchtreffer für eine Marktwertschätzung.",
+      "location": "Ludwigsau",
+      "created_at": "2026-12-10T12:02:07.000Z",
+      "url": "https://www.kleinanzeigen.de/s-anzeige/auto-vw-fox/3595398270-216-11713"
+    },
+    {
+      "id": "3595677076",
+      "title": "Polo 86 c Wintet Auto",
+      "price": 600,
+      "estimated_market_value": null,
+      "cost_reserve": 850,
+      "estimated_profit": null,
+      "profit_target": 800,
+      "status": "NICHT AUSREICHEND BEWERTBAR",
+      "seller_type": "PRIVATE",
+      "comparable_ads": 1,
+      "model_key": "polo",
+      "estimation_note": "Nicht ausreichend viele vergleichbare private Suchtreffer für eine Marktwertschätzung.",
+      "location": "Barntrup",
+      "created_at": "2026-12-10T17:02:11.000Z",
+      "url": "https://www.kleinanzeigen.de/s-anzeige/polo-86-c-wintet-auto/3595677076-216-1274"
     },
     {
       "id": "3542432751",
@@ -151,40 +202,6 @@
       "url": "https://www.kleinanzeigen.de/s-anzeige/-koda-fabia-combi-gebrauchtwagen-zu-verkaufen/3542432751-216-3573"
     },
     {
-      "id": "3594103026",
-      "title": "Auto Smart Forfour 2005, halbautomatik, tüv bis Mai 27.",
-      "price": 650,
-      "estimated_market_value": null,
-      "cost_reserve": 850,
-      "estimated_profit": null,
-      "profit_target": 800,
-      "status": "NICHT AUSREICHEND BEWERTBAR",
-      "seller_type": "PRIVATE",
-      "comparable_ads": 0,
-      "model_key": "smart forfour",
-      "estimation_note": "Nicht ausreichend viele vergleichbare private Suchtreffer für eine Marktwertschätzung.",
-      "location": "Bad Oeynhausen",
-      "created_at": "2026-12-08T18:01:07.000Z",
-      "url": "https://www.kleinanzeigen.de/s-anzeige/auto-smart-forfour-2005-halbautomatik-tuev-bis-mai-27-/3594103026-216-1240"
-    },
-    {
-      "id": "3593267222",
-      "title": "Subaru Forester 2.0i SF Allrad Winterauto",
-      "price": 660,
-      "estimated_market_value": null,
-      "cost_reserve": 850,
-      "estimated_profit": null,
-      "profit_target": 800,
-      "status": "NICHT AUSREICHEND BEWERTBAR",
-      "seller_type": "PRIVATE",
-      "comparable_ads": 0,
-      "model_key": null,
-      "estimation_note": "Nicht ausreichend viele vergleichbare private Suchtreffer für eine Marktwertschätzung.",
-      "location": "Hildesheim",
-      "created_at": "2026-12-07T17:56:01.000Z",
-      "url": "https://www.kleinanzeigen.de/s-anzeige/subaru-forester-2-0i-sf-allrad-winterauto/3593267222-216-3149"
-    },
-    {
       "id": "3594862660",
       "title": "Auto mit mindestens 1.Monat Tüv gesucht!",
       "price": 700,
@@ -200,23 +217,6 @@
       "location": "Rinteln",
       "created_at": "2026-12-09T16:41:13.000Z",
       "url": "https://www.kleinanzeigen.de/s-anzeige/auto-mit-mindestens-1-monat-tuev-gesucht-/3594862660-216-2512"
-    },
-    {
-      "id": "3593638062",
-      "title": "Hyundai Santa Fe 2.0 diesel, Automatic",
-      "price": 700,
-      "estimated_market_value": null,
-      "cost_reserve": 1150,
-      "estimated_profit": null,
-      "profit_target": 800,
-      "status": "NICHT AUSREICHEND BEWERTBAR",
-      "seller_type": "PRIVATE",
-      "comparable_ads": 0,
-      "model_key": null,
-      "estimation_note": "Nicht ausreichend viele vergleichbare private Suchtreffer für eine Marktwertschätzung.",
-      "location": "Fulda",
-      "created_at": "2026-12-09T09:54:31.000Z",
-      "url": "https://www.kleinanzeigen.de/s-anzeige/hyundai-santa-fe-2-0-diesel-automatic/3593638062-216-4884"
     },
     {
       "id": "3594015977",
@@ -236,6 +236,23 @@
       "url": "https://www.kleinanzeigen.de/s-anzeige/auto-ford-c-max/3594015977-216-2856"
     },
     {
+      "id": "3595250775",
+      "title": "BMW 3er Erstzulassung 2004, Benzin/Flüssiggas",
+      "price": 800,
+      "estimated_market_value": null,
+      "cost_reserve": 850,
+      "estimated_profit": null,
+      "profit_target": 800,
+      "status": "NICHT AUSREICHEND BEWERTBAR",
+      "seller_type": "PRIVATE",
+      "comparable_ads": 0,
+      "model_key": "bmw 3er",
+      "estimation_note": "Nicht ausreichend viele vergleichbare private Suchtreffer für eine Marktwertschätzung.",
+      "location": "Weilburg",
+      "created_at": "2026-12-10T09:20:20.000Z",
+      "url": "https://www.kleinanzeigen.de/s-anzeige/bmw-3er-erstzulassung-2004-benzin-fluessiggas/3595250775-216-4856"
+    },
+    {
       "id": "3549220869",
       "title": "VW Polo 9 N 1,4 l 75 Ps BJ 2003 Winterauto Made in Germany TOP",
       "price": 850,
@@ -245,12 +262,29 @@
       "profit_target": 800,
       "status": "NICHT AUSREICHEND BEWERTBAR",
       "seller_type": "PRIVATE",
-      "comparable_ads": 0,
+      "comparable_ads": 1,
       "model_key": "vw polo",
       "estimation_note": "Nicht ausreichend viele vergleichbare private Suchtreffer für eine Marktwertschätzung.",
       "location": "Brakel",
-      "created_at": "2026-12-09T20:42:30.000Z",
+      "created_at": "2026-12-10T20:42:30.000Z",
       "url": "https://www.kleinanzeigen.de/s-anzeige/vw-polo-9-n-1-4-l-75-ps-bj-2003-winterauto-made-in-germany-top/3549220869-216-1279"
+    },
+    {
+      "id": "3593671480",
+      "title": "Mercedes-Benz W203 C200 Benzin/LPG, Avantgarde",
+      "price": 850,
+      "estimated_market_value": null,
+      "cost_reserve": 1150,
+      "estimated_profit": null,
+      "profit_target": 800,
+      "status": "NICHT AUSREICHEND BEWERTBAR",
+      "seller_type": "PRIVATE",
+      "comparable_ads": 0,
+      "model_key": "mercedes c200",
+      "estimation_note": "Nicht ausreichend viele vergleichbare private Suchtreffer für eine Marktwertschätzung.",
+      "location": "Herford",
+      "created_at": "2026-12-08T10:23:52.000Z",
+      "url": "https://www.kleinanzeigen.de/s-anzeige/mercedes-benz-w203-c200-benzin-lpg-avantgarde/3593671480-216-1834"
     },
     {
       "id": "3557652451",
@@ -270,25 +304,8 @@
       "url": "https://www.kleinanzeigen.de/s-anzeige/suchen-pkw-mit-tuev-automatik-und-ahk-/3557652451-216-3062"
     },
     {
-      "id": "3593671480",
-      "title": "Mercedes-Benz W203 C200 Benzin/LPG, Avantgarde",
-      "price": 890,
-      "estimated_market_value": null,
-      "cost_reserve": 1150,
-      "estimated_profit": null,
-      "profit_target": 800,
-      "status": "NICHT AUSREICHEND BEWERTBAR",
-      "seller_type": "PRIVATE",
-      "comparable_ads": 0,
-      "model_key": "mercedes c200",
-      "estimation_note": "Nicht ausreichend viele vergleichbare private Suchtreffer für eine Marktwertschätzung.",
-      "location": "Herford",
-      "created_at": "2026-12-08T10:23:52.000Z",
-      "url": "https://www.kleinanzeigen.de/s-anzeige/mercedes-benz-w203-c200-benzin-lpg-avantgarde/3593671480-216-1834"
-    },
-    {
-      "id": "3594996539",
-      "title": "Auto Ford Fiesta",
+      "id": "3595466327",
+      "title": "Auto Renault Megane",
       "price": 900,
       "estimated_market_value": null,
       "cost_reserve": 1150,
@@ -296,12 +313,12 @@
       "profit_target": 800,
       "status": "NICHT AUSREICHEND BEWERTBAR",
       "seller_type": "PRIVATE",
-      "comparable_ads": 2,
-      "model_key": "ford fiesta",
+      "comparable_ads": 0,
+      "model_key": "renault megane",
       "estimation_note": "Nicht ausreichend viele vergleichbare private Suchtreffer für eine Marktwertschätzung.",
-      "location": "Laubach",
-      "created_at": "2026-12-09T19:17:08.000Z",
-      "url": "https://www.kleinanzeigen.de/s-anzeige/auto-ford-fiesta/3594996539-216-4680"
+      "location": "Weilburg",
+      "created_at": "2026-12-10T13:15:32.000Z",
+      "url": "https://www.kleinanzeigen.de/s-anzeige/auto-renault-megane/3595466327-216-4856"
     },
     {
       "id": "3579387873",
@@ -334,12 +351,12 @@
       "model_key": null,
       "estimation_note": "Nicht ausreichend viele vergleichbare private Suchtreffer für eine Marktwertschätzung.",
       "location": "Salzkotten",
-      "created_at": "2026-12-08T21:02:30.000Z",
+      "created_at": "2026-12-10T21:02:30.000Z",
       "url": "https://www.kleinanzeigen.de/s-anzeige/subaru-forester-2-0-allrad-hubertus-revierauto/3567012580-216-1362"
     },
     {
-      "id": "3594712560",
-      "title": "Auto Chevrolet Cruze",
+      "id": "3595638618",
+      "title": "Ich verkaufe ein Auto.",
       "price": 1000,
       "estimated_market_value": null,
       "cost_reserve": 850,
@@ -350,9 +367,9 @@
       "comparable_ads": 0,
       "model_key": null,
       "estimation_note": "Nicht ausreichend viele vergleichbare private Suchtreffer für eine Marktwertschätzung.",
-      "location": "Vellmar",
-      "created_at": "2026-12-09T14:10:34.000Z",
-      "url": "https://www.kleinanzeigen.de/s-anzeige/auto-chevrolet-cruze/3594712560-216-4411"
+      "location": "Gütersloh",
+      "created_at": "2026-12-10T16:20:28.000Z",
+      "url": "https://www.kleinanzeigen.de/s-anzeige/ich-verkaufe-ein-auto-/3595638618-216-1745"
     },
     {
       "id": "3594708079",
@@ -370,23 +387,6 @@
       "location": "Ebeleben",
       "created_at": "2026-12-09T14:05:49.000Z",
       "url": "https://www.kleinanzeigen.de/s-anzeige/pkw-gesucht-/3594708079-216-20626"
-    },
-    {
-      "id": "3594363129",
-      "title": "Winter Auto Peugeot 206 mit TÜV.",
-      "price": 1000,
-      "estimated_market_value": null,
-      "cost_reserve": 850,
-      "estimated_profit": null,
-      "profit_target": 800,
-      "status": "NICHT AUSREICHEND BEWERTBAR",
-      "seller_type": "PRIVATE",
-      "comparable_ads": 0,
-      "model_key": "peugeot 206",
-      "estimation_note": "Nicht ausreichend viele vergleichbare private Suchtreffer für eine Marktwertschätzung.",
-      "location": "Lage",
-      "created_at": "2026-12-09T07:42:41.000Z",
-      "url": "https://www.kleinanzeigen.de/s-anzeige/winter-auto-peugeot-206-mit-tuev-/3594363129-216-1656"
     },
     {
       "id": "3593950372",
@@ -440,6 +440,23 @@
       "url": "https://www.kleinanzeigen.de/s-anzeige/-vw-golf-4-gebrauchtwagen-/3579678441-216-1264"
     },
     {
+      "id": "3595643675",
+      "title": "Auto Dazia Sandero",
+      "price": 1200,
+      "estimated_market_value": null,
+      "cost_reserve": 850,
+      "estimated_profit": null,
+      "profit_target": 800,
+      "status": "NICHT AUSREICHEND BEWERTBAR",
+      "seller_type": "PRIVATE",
+      "comparable_ads": 0,
+      "model_key": "sandero",
+      "estimation_note": "Nicht ausreichend viele vergleichbare private Suchtreffer für eine Marktwertschätzung.",
+      "location": "Wernigerode",
+      "created_at": "2026-12-10T16:25:30.000Z",
+      "url": "https://www.kleinanzeigen.de/s-anzeige/auto-dazia-sandero/3595643675-216-2275"
+    },
+    {
       "id": "3594744045",
       "title": "Verkaufe Opas Auto",
       "price": 1200,
@@ -472,6 +489,23 @@
       "location": "Halle (Westfalen)",
       "created_at": "2026-12-08T15:03:20.000Z",
       "url": "https://www.kleinanzeigen.de/s-anzeige/gebrauchtwagen/3593936071-216-1596"
+    },
+    {
+      "id": "3595426333",
+      "title": "Subaru Legacy 2.0 AWD Automatik | LPG | Panorama | Leder",
+      "price": 1270,
+      "estimated_market_value": null,
+      "cost_reserve": 850,
+      "estimated_profit": null,
+      "profit_target": 800,
+      "status": "NICHT AUSREICHEND BEWERTBAR",
+      "seller_type": "PRIVATE",
+      "comparable_ads": 0,
+      "model_key": null,
+      "estimation_note": "Nicht ausreichend viele vergleichbare private Suchtreffer für eine Marktwertschätzung.",
+      "location": "Schmalkalden",
+      "created_at": "2026-12-10T12:32:51.000Z",
+      "url": "https://www.kleinanzeigen.de/s-anzeige/subaru-legacy-2-0-awd-automatik-lpg-panorama-leder/3595426333-216-3648"
     },
     {
       "id": "3594179490",
@@ -544,7 +578,7 @@
     {
       "id": "3588847766",
       "title": "VW Golf Autogas LPG Klima",
-      "price": 1490,
+      "price": 1480,
       "estimated_market_value": null,
       "cost_reserve": 850,
       "estimated_profit": null,
@@ -555,7 +589,7 @@
       "model_key": "vw golf",
       "estimation_note": "Nicht ausreichend viele vergleichbare private Suchtreffer für eine Marktwertschätzung.",
       "location": "Brilon",
-      "created_at": "2026-12-09T19:42:30.000Z",
+      "created_at": "2026-12-10T19:42:30.000Z",
       "url": "https://www.kleinanzeigen.de/s-anzeige/vw-golf-autogas-lpg-klima/3588847766-216-1269"
     },
     {
@@ -576,8 +610,8 @@
       "url": "https://www.kleinanzeigen.de/s-anzeige/opel-corsa-d-tuev-neu-winterauto-uebergangsauto/3594717444-216-1493"
     },
     {
-      "id": "3590554829",
-      "title": "Ford Fiesta 1.6 TDCI    TÜV  07/2027",
+      "id": "3595153401",
+      "title": "VW Polo 6N TÜV Winterauto fahrbereit Magnat Soundanlage Subwoofer",
       "price": 1500,
       "estimated_market_value": null,
       "cost_reserve": 850,
@@ -585,12 +619,12 @@
       "profit_target": 800,
       "status": "NICHT AUSREICHEND BEWERTBAR",
       "seller_type": "PRIVATE",
-      "comparable_ads": 2,
-      "model_key": "ford fiesta",
+      "comparable_ads": 1,
+      "model_key": "vw polo",
       "estimation_note": "Nicht ausreichend viele vergleichbare private Suchtreffer für eine Marktwertschätzung.",
-      "location": "Hilchenbach",
-      "created_at": "2026-12-08T22:30:30.000Z",
-      "url": "https://www.kleinanzeigen.de/s-anzeige/ford-fiesta-1-6-tdci-tuev-07-2027/3590554829-216-1468"
+      "location": "Lennestadt",
+      "created_at": "2026-12-10T06:02:32.000Z",
+      "url": "https://www.kleinanzeigen.de/s-anzeige/vw-polo-6n-tuev-winterauto-fahrbereit-magnat-soundanlage-subwoofer/3595153401-216-1463"
     },
     {
       "id": "3593398886",
@@ -608,40 +642,6 @@
       "location": "Hameln",
       "created_at": "2026-12-07T20:20:51.000Z",
       "url": "https://www.kleinanzeigen.de/s-anzeige/liebhaberauto-audi-a6/3593398886-216-3064"
-    },
-    {
-      "id": "3593114265",
-      "title": "Automatisch Auto",
-      "price": 1500,
-      "estimated_market_value": null,
-      "cost_reserve": 850,
-      "estimated_profit": null,
-      "profit_target": 800,
-      "status": "NICHT AUSREICHEND BEWERTBAR",
-      "seller_type": "PRIVATE",
-      "comparable_ads": 0,
-      "model_key": null,
-      "estimation_note": "Nicht ausreichend viele vergleichbare private Suchtreffer für eine Marktwertschätzung.",
-      "location": "Kassel",
-      "created_at": "2026-12-07T15:21:17.000Z",
-      "url": "https://www.kleinanzeigen.de/s-anzeige/automatisch-auto/3593114265-216-4923"
-    },
-    {
-      "id": "3593024934",
-      "title": "DRINGEND GESUCHT: Zuverlässiges Auto auf Ratenzahlung",
-      "price": 1500,
-      "estimated_market_value": null,
-      "cost_reserve": 850,
-      "estimated_profit": null,
-      "profit_target": 800,
-      "status": "NICHT AUSREICHEND BEWERTBAR",
-      "seller_type": "PRIVATE",
-      "comparable_ads": 0,
-      "model_key": null,
-      "estimation_note": "Nicht ausreichend viele vergleichbare private Suchtreffer für eine Marktwertschätzung.",
-      "location": "Paderborn",
-      "created_at": "2026-12-07T13:50:54.000Z",
-      "url": "https://www.kleinanzeigen.de/s-anzeige/dringend-gesucht-zuverlaessiges-auto-auf-ratenzahlung/3593024934-216-2163"
     },
     {
       "id": "3580892905",
@@ -674,8 +674,25 @@
       "model_key": null,
       "estimation_note": "Nicht ausreichend viele vergleichbare private Suchtreffer für eine Marktwertschätzung.",
       "location": "Hildesheim",
-      "created_at": "2026-12-09T13:22:31.000Z",
+      "created_at": "2026-12-10T13:22:31.000Z",
       "url": "https://www.kleinanzeigen.de/s-anzeige/mazda2-benzin-1-4-l-fahranfaenger-auto/3592006412-216-3149"
+    },
+    {
+      "id": "3595284179",
+      "title": "BMW Auto Automatik",
+      "price": 1600,
+      "estimated_market_value": null,
+      "cost_reserve": 850,
+      "estimated_profit": null,
+      "profit_target": 800,
+      "status": "NICHT AUSREICHEND BEWERTBAR",
+      "seller_type": "PRIVATE",
+      "comparable_ads": 0,
+      "model_key": null,
+      "estimation_note": "Nicht ausreichend viele vergleichbare private Suchtreffer für eine Marktwertschätzung.",
+      "location": "Löhne",
+      "created_at": "2026-12-10T09:57:05.000Z",
+      "url": "https://www.kleinanzeigen.de/s-anzeige/bmw-auto-automatik/3595284179-216-1220"
     },
     {
       "id": "3594969507",
@@ -712,23 +729,6 @@
       "url": "https://www.kleinanzeigen.de/s-anzeige/bmw-auto-zu-verkaufen/3594741958-216-1220"
     },
     {
-      "id": "3593153461",
-      "title": "Hyundai i20",
-      "price": 1750,
-      "estimated_market_value": null,
-      "cost_reserve": 850,
-      "estimated_profit": null,
-      "profit_target": 800,
-      "status": "NICHT AUSREICHEND BEWERTBAR",
-      "seller_type": "PRIVATE",
-      "comparable_ads": 0,
-      "model_key": "hyundai i20",
-      "estimation_note": "Nicht ausreichend viele vergleichbare private Suchtreffer für eine Marktwertschätzung.",
-      "location": "Grünberg",
-      "created_at": "2026-12-07T15:59:28.000Z",
-      "url": "https://www.kleinanzeigen.de/s-anzeige/hyundai-i20/3593153461-216-4681"
-    },
-    {
       "id": "3594731922",
       "title": "Gebrauchtwagen Golf 5",
       "price": 1800,
@@ -755,12 +755,29 @@
       "profit_target": 800,
       "status": "NICHT AUSREICHEND BEWERTBAR",
       "seller_type": "PRIVATE",
-      "comparable_ads": 1,
+      "comparable_ads": 2,
       "model_key": "ford fiesta",
       "estimation_note": "Nicht ausreichend viele vergleichbare private Suchtreffer für eine Marktwertschätzung.",
       "location": "Gotha",
       "created_at": "2026-12-08T15:49:47.000Z",
       "url": "https://www.kleinanzeigen.de/s-anzeige/ford-fiesta-1-4-80-ps-tuev-neu-11-28-anfaenger-winterauto/3593982047-216-3718"
+    },
+    {
+      "id": "3595400680",
+      "title": "Auto Kleinwagen Ford Fiesta 1,3 Liter TÜV Neu",
+      "price": 1950,
+      "estimated_market_value": null,
+      "cost_reserve": 850,
+      "estimated_profit": null,
+      "profit_target": 800,
+      "status": "NICHT AUSREICHEND BEWERTBAR",
+      "seller_type": "PRIVATE",
+      "comparable_ads": 2,
+      "model_key": "ford fiesta",
+      "estimation_note": "Nicht ausreichend viele vergleichbare private Suchtreffer für eine Marktwertschätzung.",
+      "location": "Lage",
+      "created_at": "2026-12-10T12:04:37.000Z",
+      "url": "https://www.kleinanzeigen.de/s-anzeige/auto-kleinwagen-ford-fiesta-1-3-liter-tuev-neu/3595400680-216-1656"
     },
     {
       "id": "3593492035",
@@ -814,6 +831,40 @@
       "url": "https://www.kleinanzeigen.de/s-anzeige/smart-fortwo-coup-451-auto-pkw-mit-tuev-10-27-109537-km-71-ps/3580735718-216-3582"
     },
     {
+      "id": "3595887819",
+      "title": "Mazda 121 | 80.240km | BJ 2001 | 75PS | TÜV 08/27 | Winterauto",
+      "price": 2000,
+      "estimated_market_value": null,
+      "cost_reserve": 850,
+      "estimated_profit": null,
+      "profit_target": 800,
+      "status": "NICHT AUSREICHEND BEWERTBAR",
+      "seller_type": "PRIVATE",
+      "comparable_ads": 0,
+      "model_key": null,
+      "estimation_note": "Nicht ausreichend viele vergleichbare private Suchtreffer für eine Marktwertschätzung.",
+      "location": "Melsungen",
+      "created_at": "2026-12-10T21:58:42.000Z",
+      "url": "https://www.kleinanzeigen.de/s-anzeige/mazda-121-80-240km-bj-2001-75ps-tuev-08-27-winterauto/3595887819-216-4416"
+    },
+    {
+      "id": "3595625998",
+      "title": "Mitsubishi Colt 1.3 Winterauto 08/28 TÜV",
+      "price": 2000,
+      "estimated_market_value": null,
+      "cost_reserve": 850,
+      "estimated_profit": null,
+      "profit_target": 800,
+      "status": "NICHT AUSREICHEND BEWERTBAR",
+      "seller_type": "PRIVATE",
+      "comparable_ads": 0,
+      "model_key": null,
+      "estimation_note": "Nicht ausreichend viele vergleichbare private Suchtreffer für eine Marktwertschätzung.",
+      "location": "Bad Hersfeld",
+      "created_at": "2026-12-10T16:06:26.000Z",
+      "url": "https://www.kleinanzeigen.de/s-anzeige/mitsubishi-colt-1-3-winterauto-08-28-tuev/3595625998-216-4630"
+    },
+    {
       "id": "3586696809",
       "title": "Mercedes b-klasse automatic",
       "price": 2000,
@@ -827,7 +878,7 @@
       "model_key": "mercedes b klasse",
       "estimation_note": "Nicht ausreichend viele vergleichbare private Suchtreffer für eine Marktwertschätzung.",
       "location": "Heuchelheim",
-      "created_at": "2026-12-09T11:46:30.000Z",
+      "created_at": "2026-12-10T11:46:30.000Z",
       "url": "https://www.kleinanzeigen.de/s-anzeige/mercedes-b-klasse-automatic/3586696809-216-4721"
     },
     {
@@ -848,40 +899,6 @@
       "url": "https://www.kleinanzeigen.de/s-anzeige/audi-100-fuer-autobastler/3593369677-216-19050"
     },
     {
-      "id": "3593367242",
-      "title": "Suche gepflegtes Auto - Raum Kassel",
-      "price": 2000,
-      "estimated_market_value": null,
-      "cost_reserve": 850,
-      "estimated_profit": null,
-      "profit_target": 800,
-      "status": "NICHT AUSREICHEND BEWERTBAR",
-      "seller_type": "PRIVATE",
-      "comparable_ads": 0,
-      "model_key": null,
-      "estimation_note": "Nicht ausreichend viele vergleichbare private Suchtreffer für eine Marktwertschätzung.",
-      "location": "Kassel",
-      "created_at": "2026-12-07T19:44:04.000Z",
-      "url": "https://www.kleinanzeigen.de/s-anzeige/suche-gepflegtes-auto-raum-kassel/3593367242-216-4928"
-    },
-    {
-      "id": "3593327615",
-      "title": "Ich verkaufen meine Auto nur zum Handeler",
-      "price": 2000,
-      "estimated_market_value": null,
-      "cost_reserve": 850,
-      "estimated_profit": null,
-      "profit_target": 800,
-      "status": "NICHT AUSREICHEND BEWERTBAR",
-      "seller_type": "PRIVATE",
-      "comparable_ads": 0,
-      "model_key": null,
-      "estimation_note": "Nicht ausreichend viele vergleichbare private Suchtreffer für eine Marktwertschätzung.",
-      "location": "Hiddenhausen",
-      "created_at": "2026-12-07T19:00:38.000Z",
-      "url": "https://www.kleinanzeigen.de/s-anzeige/ich-verkaufen-meine-auto-nur-zum-handeler/3593327615-216-1660"
-    },
-    {
       "id": "3554473755",
       "title": "Gebrauchtwagen",
       "price": 2150,
@@ -899,9 +916,9 @@
       "url": "https://www.kleinanzeigen.de/s-anzeige/gebrauchtwagen/3554473755-216-20601"
     },
     {
-      "id": "3593000170",
-      "title": "Fiat 500, TÜV neu, Baujahr 2008, Auto steht in Solingen.",
-      "price": 2200,
+      "id": "3595579489",
+      "title": "va tauran 1.9 dti 2007 auto Polniche",
+      "price": 2300,
       "estimated_market_value": null,
       "cost_reserve": 850,
       "estimated_profit": null,
@@ -909,11 +926,11 @@
       "status": "NICHT AUSREICHEND BEWERTBAR",
       "seller_type": "PRIVATE",
       "comparable_ads": 0,
-      "model_key": "fiat fiat 500",
+      "model_key": null,
       "estimation_note": "Nicht ausreichend viele vergleichbare private Suchtreffer für eine Marktwertschätzung.",
-      "location": "Hildesheim",
-      "created_at": "2026-12-07T13:26:11.000Z",
-      "url": "https://www.kleinanzeigen.de/s-anzeige/fiat-500-tuev-neu-baujahr-2008-auto-steht-in-solingen-/3593000170-216-3150"
+      "location": "Neustadt",
+      "created_at": "2026-12-10T15:17:54.000Z",
+      "url": "https://www.kleinanzeigen.de/s-anzeige/va-tauran-1-9-dti-2007-auto-polniche/3595579489-216-4669"
     },
     {
       "id": "3593743693",
@@ -946,7 +963,7 @@
       "model_key": "opel corsa",
       "estimation_note": "Nicht ausreichend viele vergleichbare private Suchtreffer für eine Marktwertschätzung.",
       "location": "Schloß Holte-Stukenbrock",
-      "created_at": "2026-12-09T08:48:31.000Z",
+      "created_at": "2026-12-10T08:48:31.000Z",
       "url": "https://www.kleinanzeigen.de/s-anzeige/pkw-opel-corsa-d-mit-gasanlage/3594400554-216-1646"
     },
     {
@@ -965,6 +982,23 @@
       "location": "Dornberg",
       "created_at": "2026-12-08T18:03:41.000Z",
       "url": "https://www.kleinanzeigen.de/s-anzeige/alfa-romeo-giulietta/3594104886-216-1061"
+    },
+    {
+      "id": "3595132142",
+      "title": "Auto VW Golf5",
+      "price": 2500,
+      "estimated_market_value": null,
+      "cost_reserve": 1150,
+      "estimated_profit": null,
+      "profit_target": 800,
+      "status": "NICHT AUSREICHEND BEWERTBAR",
+      "seller_type": "PRIVATE",
+      "comparable_ads": 0,
+      "model_key": null,
+      "estimation_note": "Nicht ausreichend viele vergleichbare private Suchtreffer für eine Marktwertschätzung.",
+      "location": "Sinn",
+      "created_at": "2026-12-10T01:06:32.000Z",
+      "url": "https://www.kleinanzeigen.de/s-anzeige/auto-vw-golf5/3595132142-216-4707"
     },
     {
       "id": "3594239021",
@@ -1031,7 +1065,7 @@
       "model_key": "skoda fabia",
       "estimation_note": "Nicht ausreichend viele vergleichbare private Suchtreffer für eine Marktwertschätzung.",
       "location": "Lollar",
-      "created_at": "2026-12-09T11:56:31.000Z",
+      "created_at": "2026-12-10T11:56:31.000Z",
       "url": "https://www.kleinanzeigen.de/s-anzeige/skoda-fabia-winterauto-anfaengerauto/3563080709-216-4720"
     },
     {
@@ -1052,26 +1086,9 @@
       "url": "https://www.kleinanzeigen.de/s-anzeige/smart-sparsam-auto/3594367334-216-1524"
     },
     {
-      "id": "3595015502",
-      "title": "Mercedes Cls V6 3.0 Diesel",
-      "price": 2900,
-      "estimated_market_value": null,
-      "cost_reserve": 850,
-      "estimated_profit": null,
-      "profit_target": 800,
-      "status": "NICHT AUSREICHEND BEWERTBAR",
-      "seller_type": "PRIVATE",
-      "comparable_ads": 0,
-      "model_key": null,
-      "estimation_note": "Nicht ausreichend viele vergleichbare private Suchtreffer für eine Marktwertschätzung.",
-      "location": "Göttingen",
-      "created_at": "2026-12-09T19:40:44.000Z",
-      "url": "https://www.kleinanzeigen.de/s-anzeige/mercedes-cls-v6-3-0-diesel/3595015502-216-3140"
-    },
-    {
       "id": "3562321461",
       "title": "KIA Ceed 1,6 122 PS Winter Auto aus 1 Hand mit Neuen TÜV",
-      "price": 2990,
+      "price": 2950,
       "estimated_market_value": null,
       "cost_reserve": 850,
       "estimated_profit": null,
@@ -1082,7 +1099,7 @@
       "model_key": "kia ceed",
       "estimation_note": "Nicht ausreichend viele vergleichbare private Suchtreffer für eine Marktwertschätzung.",
       "location": "Petersberg",
-      "created_at": "2026-12-09T12:02:31.000Z",
+      "created_at": "2026-12-10T12:02:32.000Z",
       "url": "https://www.kleinanzeigen.de/s-anzeige/kia-ceed-1-6-122-ps-winter-auto-aus-1-hand-mit-neuen-tuev/3562321461-216-4616"
     },
     {
@@ -1099,7 +1116,7 @@
       "model_key": "audi a6",
       "estimation_note": "Nicht ausreichend viele vergleichbare private Suchtreffer für eine Marktwertschätzung.",
       "location": "Bad Salzuflen",
-      "created_at": "2026-12-09T17:26:31.000Z",
+      "created_at": "2026-12-10T17:26:31.000Z",
       "url": "https://www.kleinanzeigen.de/s-anzeige/audi-a6-2-7-tdi-tuev-neu-vieles-frisch-gemacht/3506436859-216-1901"
     },
     {
@@ -1122,7 +1139,7 @@
     {
       "id": "3594106269",
       "title": "Mercedes c klass 200 automatisch Diesel",
-      "price": 3000,
+      "price": 2999,
       "estimated_market_value": null,
       "cost_reserve": 850,
       "estimated_profit": null,
@@ -1133,8 +1150,25 @@
       "model_key": null,
       "estimation_note": "Nicht ausreichend viele vergleichbare private Suchtreffer für eine Marktwertschätzung.",
       "location": "Löhne",
-      "created_at": "2026-12-08T18:04:55.000Z",
+      "created_at": "2026-12-08T18:04:56.000Z",
       "url": "https://www.kleinanzeigen.de/s-anzeige/mercedes-c-klass-200-automatisch-diesel/3594106269-216-1220"
+    },
+    {
+      "id": "3595653015",
+      "title": "Auto Mazda6",
+      "price": 3000,
+      "estimated_market_value": null,
+      "cost_reserve": 850,
+      "estimated_profit": null,
+      "profit_target": 800,
+      "status": "NICHT AUSREICHEND BEWERTBAR",
+      "seller_type": "PRIVATE",
+      "comparable_ads": 0,
+      "model_key": null,
+      "estimation_note": "Nicht ausreichend viele vergleichbare private Suchtreffer für eine Marktwertschätzung.",
+      "location": "Schlitz",
+      "created_at": "2026-12-10T16:57:11.000Z",
+      "url": "https://www.kleinanzeigen.de/s-anzeige/auto-mazda6/3595653015-216-4626"
     },
     {
       "id": "3593463883",
@@ -1167,7 +1201,7 @@
       "model_key": null,
       "estimation_note": "Nicht ausreichend viele vergleichbare private Suchtreffer für eine Marktwertschätzung.",
       "location": "Bad Salzungen",
-      "created_at": "2026-12-09T18:52:30.000Z",
+      "created_at": "2026-12-10T18:52:30.000Z",
       "url": "https://www.kleinanzeigen.de/s-anzeige/peugeot-206cc-cabrio-roland-carros-tuev-neu-auto-selten/3572882009-216-3704"
     },
     {
@@ -1201,7 +1235,7 @@
       "model_key": "opel meriva",
       "estimation_note": "Nicht ausreichend viele vergleichbare private Suchtreffer für eine Marktwertschätzung.",
       "location": "Korbach",
-      "created_at": "2026-12-09T15:58:30.000Z",
+      "created_at": "2026-12-10T15:58:30.000Z",
       "url": "https://www.kleinanzeigen.de/s-anzeige/opel-meriva-b-edition-150-1-4-benzin-lpg/3580564454-216-4435"
     },
     {
@@ -1222,23 +1256,6 @@
       "url": "https://www.kleinanzeigen.de/s-anzeige/opel-vectra-a-1-8i-cdx-fliessheck-kein-rost-tuev-okt-27-auto-gm/3594844804-216-30019"
     },
     {
-      "id": "3594817854",
-      "title": "Mercedes C-Klasse 180 CDI 2.2 Diesel Automatic",
-      "price": 3400,
-      "estimated_market_value": null,
-      "cost_reserve": 872,
-      "estimated_profit": null,
-      "profit_target": 800,
-      "status": "NICHT AUSREICHEND BEWERTBAR",
-      "seller_type": "PRIVATE",
-      "comparable_ads": 0,
-      "model_key": "mercedes c klasse",
-      "estimation_note": "Nicht ausreichend viele vergleichbare private Suchtreffer für eine Marktwertschätzung.",
-      "location": "Hilter am Teutoburger Wald",
-      "created_at": "2026-12-09T15:55:29.000Z",
-      "url": "https://www.kleinanzeigen.de/s-anzeige/mercedes-c-klasse-180-cdi-2-2-diesel-automatic/3594817854-216-1634"
-    },
-    {
       "id": "3550894931",
       "title": "Verkaufen meine Auto BMW e91",
       "price": 3450,
@@ -1252,7 +1269,7 @@
       "model_key": null,
       "estimation_note": "Nicht ausreichend viele vergleichbare private Suchtreffer für eine Marktwertschätzung.",
       "location": "Hiddenhausen",
-      "created_at": "2026-12-09T17:50:31.000Z",
+      "created_at": "2026-12-10T17:50:31.000Z",
       "url": "https://www.kleinanzeigen.de/s-anzeige/verkaufen-meine-auto-bmw-e91/3550894931-216-1660"
     },
     {
@@ -1269,7 +1286,7 @@
       "model_key": null,
       "estimation_note": "Nicht ausreichend viele vergleichbare private Suchtreffer für eine Marktwertschätzung.",
       "location": "Salzgitter",
-      "created_at": "2026-12-09T13:52:30.000Z",
+      "created_at": "2026-12-10T13:52:30.000Z",
       "url": "https://www.kleinanzeigen.de/s-anzeige/kia-pikanto-lpg/3588150667-216-2439"
     },
     {
@@ -1307,6 +1324,23 @@
       "url": "https://www.kleinanzeigen.de/s-anzeige/pkw-golf-6-plus/3547847364-216-4673"
     },
     {
+      "id": "3586325622",
+      "title": "Opel Astra G OPC 2 Liter Turbo Autocross Meisterauto 2026",
+      "price": 3750,
+      "estimated_market_value": null,
+      "cost_reserve": 900,
+      "estimated_profit": null,
+      "profit_target": 800,
+      "status": "NICHT AUSREICHEND BEWERTBAR",
+      "seller_type": "PRIVATE",
+      "comparable_ads": 0,
+      "model_key": "opel astra",
+      "estimation_note": "Nicht ausreichend viele vergleichbare private Suchtreffer für eine Marktwertschätzung.",
+      "location": "Bad Rothenfelde",
+      "created_at": "2026-12-08T16:58:14.000Z",
+      "url": "https://www.kleinanzeigen.de/s-anzeige/opel-astra-g-opc-2-liter-turbo-autocross-meisterauto-2026/3586325622-216-1636"
+    },
+    {
       "id": "3594354761",
       "title": "auto Volkswagen JETTA automatik",
       "price": 3800,
@@ -1324,25 +1358,8 @@
       "url": "https://www.kleinanzeigen.de/s-anzeige/auto-volkswagen-jetta-automatik/3594354761-216-3151"
     },
     {
-      "id": "3586325622",
-      "title": "Opel Astra G OPC 2 Liter Turbo Autocross Meisterauto 2026",
-      "price": 3800,
-      "estimated_market_value": null,
-      "cost_reserve": 904,
-      "estimated_profit": null,
-      "profit_target": 800,
-      "status": "NICHT AUSREICHEND BEWERTBAR",
-      "seller_type": "PRIVATE",
-      "comparable_ads": 0,
-      "model_key": "opel astra",
-      "estimation_note": "Nicht ausreichend viele vergleichbare private Suchtreffer für eine Marktwertschätzung.",
-      "location": "Bad Rothenfelde",
-      "created_at": "2026-12-08T16:58:14.000Z",
-      "url": "https://www.kleinanzeigen.de/s-anzeige/opel-astra-g-opc-2-liter-turbo-autocross-meisterauto-2026/3586325622-216-1636"
-    },
-    {
-      "id": "3593352795",
-      "title": "BMW 120i automatic",
+      "id": "3595789976",
+      "title": "Volkswagen Touran 1.9 TDI Diesel Automatisch.",
       "price": 4000,
       "estimated_market_value": null,
       "cost_reserve": 920,
@@ -1351,11 +1368,11 @@
       "status": "NICHT AUSREICHEND BEWERTBAR",
       "seller_type": "PRIVATE",
       "comparable_ads": 0,
-      "model_key": null,
+      "model_key": "vw touran",
       "estimation_note": "Nicht ausreichend viele vergleichbare private Suchtreffer für eine Marktwertschätzung.",
       "location": "Gießen",
-      "created_at": "2026-12-07T19:28:07.000Z",
-      "url": "https://www.kleinanzeigen.de/s-anzeige/bmw-120i-automatic/3593352795-216-4714"
+      "created_at": "2026-12-10T19:21:19.000Z",
+      "url": "https://www.kleinanzeigen.de/s-anzeige/volkswagen-touran-1-9-tdi-diesel-automatisch-/3595789976-216-4714"
     },
     {
       "id": "3572943849",
@@ -1377,9 +1394,9 @@
     {
       "id": "3590867476",
       "title": "Skoda Fabia 1.2 Turbo Monte Carlo Tüv neu top Anfänger Auto",
-      "price": 4444,
+      "price": 4004,
       "estimated_market_value": null,
-      "cost_reserve": 956,
+      "cost_reserve": 920,
       "estimated_profit": null,
       "profit_target": 800,
       "status": "NICHT AUSREICHEND BEWERTBAR",
@@ -1473,7 +1490,7 @@
       "model_key": "opel zafira",
       "estimation_note": "Nicht ausreichend viele vergleichbare private Suchtreffer für eine Marktwertschätzung.",
       "location": "Northeim",
-      "created_at": "2026-12-09T10:42:30.000Z",
+      "created_at": "2026-12-10T10:42:30.000Z",
       "url": "https://www.kleinanzeigen.de/s-anzeige/opel-zafira-hu-09-2028-7-sitzer-ahk-klimaautom-szh/3555486080-216-2790"
     },
     {
@@ -1524,7 +1541,7 @@
       "model_key": null,
       "estimation_note": "Nicht ausreichend viele vergleichbare private Suchtreffer für eine Marktwertschätzung.",
       "location": "Kassel",
-      "created_at": "2026-12-08T14:20:20.000Z",
+      "created_at": "2026-12-08T14:20:21.000Z",
       "url": "https://www.kleinanzeigen.de/s-anzeige/mopedauto-microcar-mgo2/3593895318-216-4926"
     },
     {
@@ -1545,11 +1562,11 @@
       "url": "https://www.kleinanzeigen.de/s-anzeige/vw-polo-auto-kleinwagen/3594117871-216-4681"
     },
     {
-      "id": "3593095611",
-      "title": "Hummer H3 3.5 Comfort Comfort",
-      "price": 5999,
+      "id": "3593479332",
+      "title": "Ford S-Max 2.0 TDCI Automatic 2011",
+      "price": 6250,
       "estimated_market_value": null,
-      "cost_reserve": 1560,
+      "cost_reserve": 1125,
       "estimated_profit": null,
       "profit_target": 800,
       "status": "NICHT AUSREICHEND BEWERTBAR",
@@ -1557,9 +1574,9 @@
       "comparable_ads": 0,
       "model_key": null,
       "estimation_note": "Nicht ausreichend viele vergleichbare private Suchtreffer für eine Marktwertschätzung.",
-      "location": "Meinhard",
-      "created_at": "2026-12-07T15:01:34.000Z",
-      "url": "https://www.kleinanzeigen.de/s-anzeige/hummer-h3-3-5-comfort-comfort/3593095611-216-4734"
+      "location": "Wetter (Hessen)",
+      "created_at": "2026-12-07T23:08:40.000Z",
+      "url": "https://www.kleinanzeigen.de/s-anzeige/ford-s-max-2-0-tdci-automatic-2011/3593479332-216-4826"
     },
     {
       "id": "3594739234",
@@ -1596,23 +1613,6 @@
       "url": "https://www.kleinanzeigen.de/s-anzeige/bmw-e39-520i-lpg/3594249955-216-1649"
     },
     {
-      "id": "3593479332",
-      "title": "Ford S-Max 2.0 TDCI Automatic 2011",
-      "price": 6500,
-      "estimated_market_value": null,
-      "cost_reserve": 1170,
-      "estimated_profit": null,
-      "profit_target": 800,
-      "status": "NICHT AUSREICHEND BEWERTBAR",
-      "seller_type": "PRIVATE",
-      "comparable_ads": 0,
-      "model_key": null,
-      "estimation_note": "Nicht ausreichend viele vergleichbare private Suchtreffer für eine Marktwertschätzung.",
-      "location": "Wetter (Hessen)",
-      "created_at": "2026-12-07T23:08:39.000Z",
-      "url": "https://www.kleinanzeigen.de/s-anzeige/ford-s-max-2-0-tdci-automatic-2011/3593479332-216-4826"
-    },
-    {
       "id": "3592536313",
       "title": "PKW VW Up in sehr gutem Zustand",
       "price": 6900,
@@ -1643,7 +1643,7 @@
       "model_key": null,
       "estimation_note": "Nicht ausreichend viele vergleichbare private Suchtreffer für eine Marktwertschätzung.",
       "location": "Ohrdruf",
-      "created_at": "2026-12-04T15:26:13.000Z",
+      "created_at": "2026-12-09T22:04:16.000Z",
       "url": "https://www.kleinanzeigen.de/s-anzeige/bmw-2er-218i-active-tourer-service-neu-tuev-5-27-auto-pkw/3590259280-216-18220"
     }
   ],
